@@ -16,6 +16,12 @@ DJI entwickelt das System ständig weiter. Nachfolgend findet ihr einen Versuch,
 
 [Quelle](https://fpvwiki.co.uk/dji-fpv-goggles-drones-and-air-unit-compatibility-chart)
 
+### Kompatibilität beim Gebrauchtkauf prüfen
+
+Prüfe vor dem Kauf die genaue Kombination aus Brille, Drohne oder Air Unit, Fernsteuerung und Firmware. Die ähnlich benannten DJI FPV Goggles V2 und DJI Goggles 2 gehören zu unterschiedlichen Generationen. Für Kameradrohnen und Motion Controller hilft die [aktuelle Kompatibilitätsübersicht von DJI](https://support.dji.com/help/content?customId=01700010143&spaceId=17). Für Air Units gilt die Dokumentation des jeweiligen Modells.
+
+Beim Gebrauchtkauf kommen der Zustand von Linsen, Displays und Anschlüssen sowie die Frage nach dem vollständigen Lieferumfang hinzu. Der [Gebrauchtkauf-Check von Reboot Hub](https://reboot-hub.com/de/blogs/the-reboot-hub-chronicle/dji-goggles-fpv-buying-guide-compatibility-condition-region) beschreibt diese Prüfungen aus Sicht eines unabhängigen Händlers.
+
 ## DJI und FPV-Rennen
 
 Aufgrund der technischen Funktionsweise des DJI-Systems ist dieses bei den großen Rennveranstaltungen eher selten erlaubt. Viele Piloten, die hauptsächlich DJI fliegen, greifen hier auf einen Analog-Adapter zurück. Zumindest bei den älteren Modellen der DJI-Brille (siehe unten).
